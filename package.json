@@ -1,6 +1,6 @@
 {
   "name": "easysh",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Plain-English to shell command translator with optional execution",
   "author": "Akshit Proothi",
   "license": "MIT",
