@@ -1,0 +1,44 @@
+{
+  "name": "shellwise",
+  "version": "0.1.0",
+  "description": "Plain-English to shell command translator with optional execution",
+  "author": "Akshit Proothi",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "shellwise": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.52.0",
+    "commander": "^12.1.0",
+    "execa": "^9.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "shell",
+    "cli",
+    "ai",
+    "terminal",
+    "llm"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aproothi/shellwise"
+  }
+}
