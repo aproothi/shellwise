@@ -6,7 +6,7 @@ import { run } from "./shell.js";
 
 async function main() {
   const program = new Command()
-    .name("shellwise")
+    .name("easysh")
     .description("Translate plain English to shell commands")
     .argument("<query>", "what you want to do")
     .option("-y, --yes", "run the command without prompting")
